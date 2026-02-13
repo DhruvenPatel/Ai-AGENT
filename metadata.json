@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Lumina AI: Enterprise Agent Orchestrator",
+  "description": "A production-grade AI Agent platform featuring multi-role orchestration, persistent memory simulation, tool integration, and observability dashboards, designed for industrial-scale deployment.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
